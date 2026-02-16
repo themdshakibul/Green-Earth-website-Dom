@@ -65,9 +65,11 @@ function updateCart() {
     div.classList.add("flex", "justify-between", "items-center", "mb-2", "b-2");
 
     div.innerHTML = `
-      <div class="pb-5">
-        <h4>${item.name}</h4>
-        <p>$${item.price} x ${item.quantity}</p>
+      <div class="pb-5 flex items-center justify-between">
+        <div>
+          <h4>${item.name}</h4>
+          <p>$${item.price} x ${item.quantity}</p>
+        </div>
       </div>
     `;
 
@@ -77,3 +79,5 @@ function updateCart() {
   cardCount.innerText = totalItems;
   totalPrice.innerText = "$" + total;
 }
+
+
